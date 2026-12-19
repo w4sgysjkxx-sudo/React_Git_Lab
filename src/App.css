@@ -6,34 +6,136 @@
 
 body {
   margin: 0;
-  background-color: #f0f0f0;
+  background-color: #f3edf5;
   font-family: Arial, sans-serif;
 }
 
 .container {
-  width: 400px;
-  margin: 80px auto;
-  padding: 25px;
+  width: 650px;
+  max-width: calc(100% - 60px);
+  margin: 70px auto;
+  padding: 30px;
   background-color: white;
-  border-radius: 10px;
+  border-radius: 20px;
   text-align: center;
+  box-shadow: 0 5px 25px rgba(80, 50, 80, 0.12);
 }
 
 h1 {
-  color: #333;
+  color: #805477;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #888;
+  margin-bottom: 30px;
 }
 
 h2 {
-  color: #555;
+  color: #805477;
 }
 
-.menu {
+.inputs {
+  display: flex;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.input-group {
+  flex: 1;
   text-align: left;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #6d526d;
+  font-weight: bold;
+}
+
+.input-group input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d9c8dc;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+.input-group input:focus {
+  border-color: #805477;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
   margin-top: 20px;
 }
 
-.menu p {
-  padding: 10px;
-  background-color: #e8e8e8;
-  border-radius: 5px;
+.buttons button {
+  flex: 1;
+  padding: 13px 5px;
+  border: none;
+  border-radius: 8px;
+  background-color: #805477;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.buttons button:hover {
+  background-color: #674060;
+}
+
+.result-box {
+  margin-top: 30px;
+  padding: 15px;
+  background-color: #f3edf5;
+  border-radius: 12px;
+}
+
+.result-box p {
+  color: #805477;
+  font-weight: bold;
+}
+
+.result-box h2 {
+  font-size: 28px;
+  overflow-wrap: anywhere;
+}
+
+.error {
+  color: #d04444;
+  font-weight: bold;
+}
+
+.clear-button {
+  margin-top: 15px;
+  padding: 11px 25px;
+  border: 1px solid #805477;
+  border-radius: 8px;
+  background-color: white;
+  color: #805477;
+  cursor: pointer;
+}
+
+.clear-button:hover {
+  background-color: #f3edf5;
+}
+
+@media (max-width: 600px) {
+  .inputs {
+    flex-direction: column;
+  }
+
+  .buttons {
+    flex-wrap: wrap;
+  }
+
+  .buttons button {
+    flex: 1 1 40%;
+  }
 }
